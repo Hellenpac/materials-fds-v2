@@ -1,0 +1,99 @@
+Timestamp,What is your age group?,What is your gender?,How many people live in your home?,Do you consider yourself a more introverted or extroverted person?,What is your current main occupation?,"If student, how many hours do you spend studying per day?","If working, how many hours do you spend at work per day?",How many days per week do you exercise?,"On average, how many minutes per session do you exercise?",How many hours per day do you spend on screens on average?,How many hours you sleep per night on average?,What is your primary mode of transportation?,How long do you spend commuting to school or work per day on average?,How often do you participate in community activities?,"On a scale 1-4, how much do you feel connected to your community? 
+1 - Not connected, 4 - very connected","On a scale 1 - 4, how stressed do you feel on average?
+1 - Not stressed at all, 4 - Very stressed","On a scale 1-4, how do you rate your overall health?
+1 - Poor health, 4 - Excellent health",Which do you think improves well-being more?
+12/4/2026 9:06:04,18-24,Male,7,Introverted,Student,7,0,1,60,6,8,Car,12,Rarely,1,3,2,Social interaction
+12/4/2026 13:43:04,18-24,Male,5,Extroverted,Employed Part-Time,1,8,6,60,5,6,Car,15 minutes,Weekly,2,3,2,Physical exercise
+12/4/2026 20:46:32,35-44,Prefer not to say,4,Introverted,Employed Full-Time,1,10,5,30,10,6,Car,10 min,Weekly,3,4,3,Physical exercise
+12/4/2026 22:18:06,25-34,Female,3,Introverted,Student,2,5,3,50,3,10,Car,40,Monthly,2,3,4,Physical exercise
+12/4/2026 22:51:41,18-24,Male,3,Introverted,Student,2,0,5,60,7,6,Car,20,Rarely,2,3,3,Physical exercise
+12/5/2026 18:00:42,25-34,Male,2,Introverted,Student,2 Hours at class,I don't have a job. I'm a CSM student.,2,5 or 10 min,An hour or 2,7 or 8 hours,Public Transit,2 hours,Never,2,3,3,Social interaction
+12/5/2026 22:59:24,35-44,Female,2,Extroverted,Employed Full-Time,1-2,8-9,4,30,7,8,Car,20,Monthly,3,1,3,Social interaction
+12/6/2026 18:17:38,25-34,Male,3,Introverted,Student,5,N/A,2,30,10,6.5,Car,20 minutes,Rarely,1,2,2,Social interaction
+12/6/2026 20:11:54,25-34,Male,2,Introverted,Student,1 hour or less,I don't have a work job,3,5 or 10 min,An hour or sometimes more,7 to 8 hours,Public Transit,"Every Thurdsay. An hour to CSM, an hour back to my house.",Weekly,2,3,3,Social interaction
+12/6/2026 21:25:27,18-24,Female,4,Introverted,Student,2,0,3,30,11,9,Public Transit,2,Rarely,2,4,4,Social interaction
+12/6/2026 21:45:30,18-24,Male,3,Introverted,Student,2,0,7,120,5,9,Car,40 mins,Weekly,4,3,4,Social interaction
+12/7/2026 10:25:22,18-24,Male,2,Introverted,Student,3,0,6,80,5,8,Car,35,Rarely,2,2,3,Social interaction
+12/7/2026 11:04:40,45+,Female,4,Introverted,Unemployed,1,0,5,55,4,7,Car,20 minutes,Rarely,2,2,4,Physical exercise
+12/7/2026 14:10:30,18-24,Female,4,Introverted,Employed Part-Time,4,4,3,40,4,8,Public Transit,30,Monthly,3,3,3,Physical exercise
+12/7/2026 17:54:01,18-24,Male,2,Introverted,Student,0.5,0,3,30,10,8,Car,5,Never,1,2,3,Social interaction
+12/7/2026 20:05:38,18-24,Male,5,Extroverted,Student,3,0,5,30,5,7.5,Car,20 min,Rarely,3,2,3,Social interaction
+12/7/2026 20:27:02,18-24,Male,4,Introverted,Student,20,24,4,100,6,5,Car,15,Rarely,2,3,2,Physical exercise
+12/8/2026 11:39:11,25-34,Male,3,Introverted,Student,7,N/A,4,30,9,7.5,Walk,20,Weekly,3,2,2,Social interaction
+2026/12/05 3:15:44 PM PST,Under 18,Female,4,Introverted,Student,6,don't work,3,30,5,7,Car,1 hour,Monthly,3,2,3,Physical exercise
+2026/12/05 8:17:29 PM PST,45+,Female,4,Extroverted,Employed Full-Time,0,7,2,60,6,6,Public Transit,1 hour,Rarely,2,3,2,Physical exercise
+2026/12/06 10:19:08 AM PST,35-44,Male,4,Introverted,Employed Full-Time,0,9,3,20,4,6,Car,90 min,Rarely,2,4,2,Physical exercise
+2026/12/06 11:55:25 AM PST,35-44,Male,3,Extroverted,Employed Full-Time,0,6,4,40,3,8,Car,40 min,Rarely,2,2,4,Social interaction
+2026/12/07 8:23:24 PM PST,25-34,Female,2,Extroverted,Employed Full-Time,0,9,3,60,7,7,Car,10 min,Rarely,2,3,2,Social interaction
+2026/12/07 2:59:28 PM PST,18-24,Male,3,Extroverted,Employed Full-Time,0,9,4,60-90,8+,7-8,Public Transit,1hr 10 mins,Rarely,2,2,3,Social interaction
+2026/12/07 3:02:22 PM PST,25-34,Male,4,Introverted,Student,5-6,I work 2 days part time,3,45 mins,10,6,Walk,30 mins,Rarely,2,3,2,Social interaction
+2026/12/07 3:06:57 PM PST,18-24,Male,4,Introverted,Student,4,0,1,0,0,10,Walk,20,Rarely,1,2,3,Social interaction
+2026/12/07 11:09:56 PM PST,Under 18,Female,4,Introverted,Student,2,0,1,30,10,6,Car,30 min,Rarely,1,3,3,Social interaction
+2026/12/07 4:49:45 PM PST,45+,Female,6,Introverted,Employed Full-Time,Not a student,10,4,0,10,7,Car,40mins,Rarely,1,2,3,Social interaction
+2026/12/07 4:59:24 PM PST,25-34,Male,Alot,Extroverted,Employed Full-Time,0,8,5,90,3,8,Car,2 hours,Rarely,2,2,4,Physical exercise
+2026/12/07 5:24:57 PM PST,35-44,Male,4,Extroverted,Student,5,4,6,27.272727,5.5,7,Car,10 minutes,Weekly,1,3,3,Physical exercise
+2026/12/07 5:27:54 PM PST,18-24,Prefer not to say,4,Extroverted,Student,A lot,A lot,1,20 min,A lot,>9,Car,0 min,Rarely,1,3,4,Social interaction
+2026/12/07 8:16:55 PM PST,Under 18,Prefer not to say,4,Extroverted,Student,3-4,1-2,2,10,All my school and stuff is online so.. a lot?,6-8,Car,Depends on the day but like 30 minutes?,Weekly,2,3,3,Social interaction
+2026/12/07 8:20:41 PM PST,Under 18,Female,5,Extroverted,Student,0,0,5,1 hour,5,8,Car,5,Rarely,3,1,4,Social interaction
+2026/12/07 8:23:37 PM PST,25-34,Male,2,Introverted,Employed Full-Time,1.5,10.5,4,90,5,7,Car,90 min,Never,1,2,2,Physical exercise
+2026/12/07 8:28:15 PM PST,18-24,Male,4,Extroverted,Employed Part-Time,2,3,5,45,2,8,Car,1 hour,Never,1,3,3,Social interaction
+2026/12/07 8:43:22 PM PST,18-24,Female,4,Introverted,Student,5,0,1,30,7,7,Walk,10 min,Rarely,2,3,2,Social interaction
+2026/12/07 8:43:34 PM PST,25-34,Female,2,Introverted,Employed Full-Time,0,10,1,1,2.5,6,Car,45 minutes,Never,1,2,1,Physical exercise
+2026/12/07 8:43:48 PM PST,18-24,Female,3,Introverted,Student,3,0,5,15,11,5,Public Transit,45 minutes,Weekly,1,3,2,Social interaction
+12/6/2026 21:51:18,Under 18,Male,7,Introverted,Student,1,0,7,120,8,8,Public Transit,30,Rarely,1,1,4,Social interaction
+12/6/2026 21:51:24,Under 18,Male,6,Introverted,Student,0.5-1,2,6,2-3 hr,4,5,Car,1 hr,Weekly,2,4,2,Social interaction
+12/6/2026 21:55:48,Under 18,Female,3,Introverted,Student,1-2,0,7,120 min,240+,7.5 hour,Public Transit,30-40 min,Rarely,2,4,2,Physical exercise
+12/6/2026 23:00:30,18-24,Male,3,Introverted,Student,1-4,0,7,120,10,9,Car,40 mins,Monthly,3,4,4,Social interaction
+12/6/2026 23:06:56,Under 18,Female,8,Introverted,Student,4,2.5,5,90 minutes,4,6-7,Car,20,Monthly,3,3,3,Physical exercise
+12/6/2026 18:52:20,45+,Male,3,Extroverted,Retired,0,0,5,60,4,8,Car,0,Rarely,2,2,3,Physical exercise
+12/6/2026 18:52:39,18-24,Male,2,Introverted,Student,2-3,0,2,45,4,7,Walk,14,Rarely,2,2,3,Social interaction
+12/6/2026 18:53:37,45+,Female,3,Extroverted,Employed Full-Time,0,8,5,45,8,8,Car,45 minutes,Rarely,2,2,3,Physical exercise
+12/6/2026 18:54:34,18-24,Female,2,Extroverted,Student,7,0,4,30,8,6,Walk,20 minutes,Monthly,3,3,3,Physical exercise
+12/6/2026 18:57:58,Under 18,Male,4,Introverted,Student,13,5,5,120,8,6,Car,20 min,Rarely,1,2,2,Social interaction
+2026/12/07 10:28:21 AM PST,45+,Female,2,Extroverted,Employed Full-Time,N/a ,8,7,60-120 min ,1.5,6.5,Car,10,Never,2,2,4,Physical exercise
+2026/12/07 10:30:14 AM PST,18-24,Male,3,Introverted,Student,5,0,4,60,5,9,Car,1 hour,Rarely,2,3,2,Physical exercise
+2026/12/07 10:37:32 AM PST,45+,Male,1,Extroverted,Employed Full-Time,Not a student ,9,4,20 minutes to 1-1/2 hours,7,6-7,Car,0,Rarely,2,3,3,Physical exercise
+2026/12/07 10:54:50 AM PST,18-24,Male,5,Extroverted,Student,3,0,2,120,7,8 1/2,Walk,10 minutes,Weekly,3,3,3,Social interaction
+2026/12/07 10:56:41 AM PST,18-24,Male,2,Extroverted,Student,2,0,6,60,3,7-8,Car,20 minutes both ways,Monthly,4,2,4,Social interaction
+2026/12/07 11:37:58 AM PST,45+,Prefer not to say,6,Extroverted,Employed Part-Time,0,6,2,120,10,4,Bike,29,Rarely,2,4,3,Social interaction
+2026/12/07 1:17:52 PM PST,18-24,Male,6,Introverted,Student,4,0.5,4,45,6,7.5,Car,1.2 hours,Weekly,3,2,4,Social interaction
+2026/12/05 11:47:53 PM PST,45+,Female,2,Introverted,Retired,0,0,5,45,4,7,Car,0,Weekly,4,2,3,Social interaction
+2026/12/06 7:26:40 AM PST,35-44,Female,6,Introverted,Employed Part-Time,0,6,3,10 to 30,6,7,Car,45 each way,Rarely,1,4,2,Social interaction
+2026/12/06 6:02:32 PM PST,45+,Male,2,Introverted,Retired,0,0,5,60,1,8,Car,0,Weekly,3,3,3,Physical exercise
+2026/12/07 7:19:30 AM PST,45+,Male,2,Introverted,Employed Part-Time,2-Jan,3-Jan,5,30-60 minutes,8-May,9-Jul,Car,3 minutes,Rarely,1,2,2,Social interaction
+2026/12/07 7:23:03 AM PST,45+,Male,2,Extroverted,Employed Full-Time,N/A,9,5,40,12,6,Car,90 minutes,Rarely,1,2,4,Social interaction
+2026/12/07 8:07:51 PM PST,35-44,Male,2,Introverted,Employed Full-Time,2hours,8 hours,1,30 minutes,3 hours,5 to 6 hours,Car,30 minutes,Rarely,3,3,3,Physical exercise
+2026/12/05 3:15:44 PM PST,Under 18,Female,4,Introverted,Student,6,don't work,3,30,5,7,Car,1 hour,Monthly,3,2,3,Physical exercise
+2026/12/05 8:17:29 PM PST,45+,Female,4,Extroverted,Employed Full-Time,0,7,2,60,6,6,Public Transit,1 hour,Rarely,2,3,2,Physical exercise
+2026/12/06 10:19:08 AM PST,35-44,Male,4,Introverted,Employed Full-Time,0,9,3,20,4,6,Car,90 min,Rarely,2,4,2,Physical exercise
+2026/12/06 11:55:25 AM PST,35-44,Male,3,Extroverted,Employed Full-Time,0,6,4,40,3,8,Car,40 min,Rarely,2,2,4,Social interaction
+2026/12/07 8:23:24 PM PST,25-34,Female,2,Extroverted,Employed Full-Time,0,9,3,60,7,7,Car,10 min,Rarely,2,3,2,Social interaction
+2026/12/07 4:42:49 PM PST,25-34,Male,2,Extroverted,Employed Full-Time,N/A,6,2,120,6,8,Public Transit,None - remote job,Weekly,3,3,3,Social interaction
+2026/12/07 4:45:20 PM PST,45+,Female,2,Introverted,Employed Full-Time,0,8,5,45,6,7,Car,2,Weekly,3,3,3,Physical exercise
+2026/12/07 8:18:47 PM PST,45+,Male,1,Extroverted,Employed Part-Time,0,5,6,60,7,8,Car,0,Weekly,3,2,3,Physical exercise
+2026/12/07 8:36:24 PM PST,45+,Male,1,Extroverted,Retired,0,0,5,60,8,6.5,Car,0,Never,2,1,4,Social interaction
+2026/12/06 2:16:58 PM PST,25-34,Male,3,Introverted,Employed Full-Time,0,8,1,20,8,6,Car,1.5hours,Rarely,1,3,2,Physical exercise
+2026/12/06 2:36:13 PM PST,18-24,Prefer not to say,2,Introverted,Student,10,0,1,0 - it didn't allow me to select 0 in the previous question.,12,6,Car,1 hour,Rarely,3,4,2,Physical exercise
+2026/12/06 3:17:25 PM PST,18-24,Female,5,Introverted,Student,4,not working,4,120,6,7,Public Transit,5 minutes,Never,1,3,3,Physical exercise
+2026/12/06 3:18:10 PM PST,25-34,Male,5,Introverted,Employed Full-Time,2,7,2,75,12,6.5,Public Transit,100 minutes,Weekly,3,2,3,Physical exercise
+2026/12/06 3:20:59 PM PST,18-24,Female,2,Extroverted,Student,8,10,4,100,9h,8h,Public Transit,1h,Weekly,3,4,2,Social interaction
+2026/12/06 3:31:56 PM PST,25-34,Male,3,Introverted,Employed Part-Time,5,5-6,4,1/2 hours,6+,5-7 hours a night,Car,25 minutes,Never,4,3,4,Physical exercise
+2026/12/06 3:51:32 PM PST,25-34,Female,2,Introverted,Student,3,7,3,30,2,5,Public Transit,30 mins,Rarely,2,3,3,Social interaction
+2026/12/06 4:05:59 PM PST,Under 18,Female,5,Extroverted,Student,5,8,2,1,4,8-7,Public Transit,2,Weekly,3,4,2,Social interaction
+2026/12/06 5:00:09 PM PST,35-44,Female,2 (including myself),Introverted,Employed Full-Time,I am not a student. ,8,3,20-30 minutes,2 hours 31 minites,7.5 hours,Car,2 hours,Rarely,2,2,3,Physical exercise
+2026/12/07 9:14:27 PM PST,45+,Female,3,Extroverted,Employed Full-Time,5,9,1,30,6,6,Car,90,Rarely,2,3,3,Physical exercise
+2026/12/07 9:21:40 PM PST,45+,Female,3,Introverted,Employed Part-Time,10hours,5hours,1,20minutes,5hours,6hours,Car,1hours,Weekly,2,2,2,Social interaction
+2026/12/07 9:21:49 PM PST,18-24,Male,3,Extroverted,Student,5 hours,3 hours,2,1.5 hours,8 hours,8 hours,Public Transit,1.5 hours,Rarely,2,4,4,Social interaction
+2026/12/07 9:22:07 PM PST,18-24,Male,3,Extroverted,Student,5,0,4,20,3,7,Public Transit,90,Rarely,2,4,4,Physical exercise
+2026/12/07 9:25:09 PM PST,18-24,Male,3,Introverted,Employed Full-Time,0,6,4,90,6,7.5,Car,0,Rarely,2,3,3,Social interaction
+12/7/2026 9:17:49,18-24,Male,4,Extroverted,Student,3,6,5,60,16,6,Car,2hours,Rarely,2,4,2,Physical exercise
+12/7/2026 9:24:15,18-24,Female,2,Introverted,Employed Full-Time,N/A,7.5 hours,3,45,5,7-8,Car,30 minutes,Rarely,2,3,2,Social interaction
+12/7/2026 9:37:24,18-24,Male,2,Introverted,Unemployed,N/A,N/A,3,2,8h,7-9,Public Transit,N/A,Never,2,2,4,Physical exercise
+12/7/2026 10:00:14,18-24,Male,4,Introverted,Student,10,0,4,90 minutes,7 hours,7 hours and 30 mins,Car,40 min,Monthly,3,2,3,Physical exercise
+12/7/2026 10:18:19,25-34,Male,2,Introverted,Unemployed,N/A,N/A,4,Between 60 minutes - 120 minutes,Around 3-4 hours,Around 6 hours,Car,N/A,Rarely,2,1,3,Social interaction
+12/7/2026 11:52:25,18-24,Male,4,Introverted,Student,4,0,5,90,6,7,Car,100 minutes,Rarely,2,3,3,Social interaction
+12/7/2026 13:22:12,18-24,Male,3,Introverted,Employed Full-Time,0,8,2,90,6,6,Car,Around 15 minutes per drive,Never,3,2,2,Social interaction
+12/7/2026 18:40:02,18-24,Male,4,Introverted,Student,3-4,8,2,90,4,7,Car,15 mins,Rarely,2,3,2,Physical exercise
+12/7/2026 11:19:20,Under 18,Male,4,Introverted,Student,"Depend on the day, and if there is a test, 0-5hrs",N/A,6,1hr,7hr,7hr,Walk,10minutes,Rarely,2,2,3,Social interaction
+12/7/2026 11:41:15,45+,Female,3,Introverted,Employed Full-Time,0,6,7,20,5,9,Car,0,Weekly,2,2,3,Physical exercise
+12/7/2026 12:25:41,35-44,Male,2,Introverted,Employed Full-Time,N/A,10,1,30,10,7,Walk,0,Never,1,4,2,Social interaction
